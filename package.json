@@ -1,0 +1,20 @@
+{
+  "name": "nextjs-waitlist",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "type": "module",
+  "dependencies": {
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
